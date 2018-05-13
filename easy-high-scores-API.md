@@ -1,6 +1,6 @@
 #### Table of Contents
 
-* Keys
+* Get your private and public key
 * RESTful API
 * Status codes
 * JSON Formatting
