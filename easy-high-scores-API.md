@@ -1,4 +1,22 @@
+# Documentation
+
+<br>
+
+#### Table of Contents
+
+* Keys
+* RESTful API
+* Status codes
+* JSON Formatting
+* Simple API
+
+<br>
+
 ### Get your private and public key
+
+Private keys are ```secrets.token_hex(32)```.
+
+Public keys are a SHA256 hash (in hex form) of the private key.
 
 ```https://easyhighscores.com/new```
 
@@ -7,6 +25,8 @@
 ### RESTful API endpoint
  
 ```https://easyhighscores.com/api/<private key>```
+
+POST/GET/DELETE.
 
 <br>
 
@@ -20,7 +40,7 @@
 
 <br>
 
-### JSON formatting
+### JSON Formatting
 
 #### POST
 
@@ -95,10 +115,15 @@ Array of deletion objects.
 
 All GET requests with optional ```|``` pipe delimitation. Score objects are formatted ```[name]-[score]```. Deletion objects are formatted ```[id]```. The following endpoints are filled with example data.
 
+<br>
 
 #### Public read-only access
 
 ```https://easyhighscores.com/api/public/<public key>```
+
+Returns an array of score objects.
+
+<br>
 
 #### Add and return updated score-list
 
@@ -106,11 +131,15 @@ All GET requests with optional ```|``` pipe delimitation. Score objects are form
 
 Returns an array of score objects with latest score among them.
 
+<br>
+
 #### Add scores
 
 ```https://easyhighscores.com/api/add/<private key>/Alice-123|Bob-345```
 
 Returns ```OK```.
+
+<br>
 
 #### Retrieve scores
 
@@ -118,17 +147,23 @@ Returns ```OK```.
 
 Returns an array of score objects.
 
+<br>
+
 #### Delete scores
 
 ```https://easyhighscores.com/api/delete/<private key>/ec4fea3e49ca4c229ca2d471dcdde6ac|a8b158c49d8a427b865fd586e5886ea0```
 
 Returns ```OK```.
 
+<br>
+
 #### Top X scores
 
 ```https://easyhighscores.com/api/top/<private key>/10```
 
 Returns an array of score objects.
+
+<br>
 
 #### Amount of scores
 
