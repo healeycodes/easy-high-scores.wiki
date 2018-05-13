@@ -14,7 +14,7 @@ Private keys are ```secrets.token_hex(32)```.
 
 Public keys are a SHA256 hash (in hex form) of the private key.
 
-```https://easyhighscores.com/new```
+Both are obtained via ```https://easyhighscores.com/new```
 
 <br>
 
