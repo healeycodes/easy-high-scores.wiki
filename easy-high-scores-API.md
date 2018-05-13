@@ -95,6 +95,11 @@ Array of deletion objects.
 
 All GET requests with optional ```|``` pipe delimitation. Score objects are formatted ```[name]-[score]```. Deletion objects are formatted ```[id]```. The following endpoints are filled with example data.
 
+
+#### Public read-only access
+
+```https://easyhighscores.com/api/public/<public key>```
+
 #### Add and return updated score-list
 
 ```https://easyhighscores.com/api/addreturn/<private key>/Alice-123|Bob-345```
