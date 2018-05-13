@@ -1,7 +1,3 @@
-# Documentation
-
-<br>
-
 #### Table of Contents
 
 * Keys
